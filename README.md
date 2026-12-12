@@ -17,7 +17,8 @@ output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`):
 > open. The form, the password, the 2019 article you still haven't read:
 > all gone. We saved nothing. You're welcome.
 
-185 characters, one line, no trailing newline.
+186 characters, one line, no trailing newline — comfortably within
+the 199-character limit, verified by running the entry.
 
 ## Why this line
 
